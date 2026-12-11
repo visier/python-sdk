@@ -294,6 +294,7 @@ test/test_dv_export_status.py
 test/test_dynamic_dimension_filter_dto.py
 test/test_dynamic_dimension_value_filter_dto.py
 test/test_dynamic_property_mapping_dto.py
+test/test_dynamic_subject_member_set_parameter_value_dto.py
 test/test_echo_auth_params_dto.py
 test/test_echo_basic_auth_dto.py
 test/test_echo_o_auth_dto.py
@@ -1318,6 +1319,7 @@ visier_platform_sdk/models/dv_export_status.py
 visier_platform_sdk/models/dynamic_dimension_filter_dto.py
 visier_platform_sdk/models/dynamic_dimension_value_filter_dto.py
 visier_platform_sdk/models/dynamic_property_mapping_dto.py
+visier_platform_sdk/models/dynamic_subject_member_set_parameter_value_dto.py
 visier_platform_sdk/models/echo_auth_params_dto.py
 visier_platform_sdk/models/echo_basic_auth_dto.py
 visier_platform_sdk/models/echo_o_auth_dto.py
