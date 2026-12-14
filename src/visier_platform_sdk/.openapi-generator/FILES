@@ -207,6 +207,7 @@ test/test_data_provider_auth_information_dto.py
 test/test_data_provider_auth_params_dto.py
 test/test_data_provider_basic_information_dto.py
 test/test_data_provider_basic_metadata_dto.py
+test/test_data_provider_settings_dto.py
 test/test_data_query_advanced_filter_dto.py
 test/test_data_query_aggregation_type_parameter_value_dto.py
 test/test_data_query_api.py
@@ -1239,6 +1240,7 @@ visier_platform_sdk/models/data_provider_auth_information_dto.py
 visier_platform_sdk/models/data_provider_auth_params_dto.py
 visier_platform_sdk/models/data_provider_basic_information_dto.py
 visier_platform_sdk/models/data_provider_basic_metadata_dto.py
+visier_platform_sdk/models/data_provider_settings_dto.py
 visier_platform_sdk/models/data_query_advanced_filter_dto.py
 visier_platform_sdk/models/data_query_aggregation_type_parameter_value_dto.py
 visier_platform_sdk/models/data_query_key_group_filter_dto.py
